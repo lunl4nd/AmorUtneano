@@ -1,0 +1,18 @@
+Ok, estas son algunas aclaraciones como para que jueguen mejor.
+
+Lo primero es que recuerden que fue un solo mono haciendo esto, el juego no es perfecto. 
+
+Para no asumir y por las dudas lo digo, abran el .cbp y presionen F9 en pc o FN + F9 en notebooks.
+
+Si se spamea mucho el espacio los dibujos se van 
+a salir, lo mismo con hacer constantes alt tab. El juego fue diseñado para que se vaya a un ritmo moderado, no para un speedrun.
+
+El botón de "No" en el laboratorio no funciona por alguna razón. La verdad que no me metí y ya no me quiero meter a arreglarlo. Así que sepan que si le dan al laboratorio,
+los va a llevar obligadamente al final, a no ser que cierren el juego y carguen la partida.
+
+Y quiero agradecerles por la motivación y el apoyo, ustedes están siendo mis beta testers para ver si la idea les parece buena y quieren conocer más de Kyle y Ezekiel.
+
+Así que nada, después de un par de meses, esto es Amor UTNeano.
+
+con mucho amor,
+Lun.
